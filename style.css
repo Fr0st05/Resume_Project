@@ -1,0 +1,29 @@
+table{
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    background-color: #fbfefb;
+}
+
+td, th{
+    border: 1px solid #000000;
+    padding: 25px;
+
+}
+
+th{
+    background-color: #ecc8af;
+    color: rgb(0, 0, 0);
+}
+td{
+    background-color: #d0b8ac;
+}
+
+p{
+    font-family: 'Times New Roman', Arial, monospace;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+}
+#pa{
+    background-color: #f3d8c7;
+}
